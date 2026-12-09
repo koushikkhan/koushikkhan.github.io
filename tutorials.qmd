@@ -1,17 +1,15 @@
 ---
-title: "Books & Tutorials"
+title: "Tutorials"
 from: markdown+emoji
 resources:
   - .nojekyll
 ---
 
-The books and tutorials featured on this page have either been created or curated for the purpose of teaching Statistics and Data Science. All external resources are properly credited to their original authors. Legitimate download links for the materials are provided below.
+The tutorials featured on this page have either been created by me or curated for the purpose of teaching. All external resources are properly credited to their original authors. Legitimate download links for the materials are provided below.
 
 | Topic            | Resource Link                       |
 |-------------------|-------------------------------------|
-| Introduction to Logistic Regression| [PDF](resources/pdf/tutorials/logistic_regression_tutorial.pdf) |
-| Survival Analysis - A Gentle Introduction| [PDF](resources/pdf/tutorials/survival-analysis-tutorial.pdf) |
-| Multilevel Modelling - A Gentle Introduction| [PDF](resources/pdf/tutorials/multilevel-models-tutorial.pdf) |
-| Analysis of Time Series by [Aditya Guntuboyina](https://www.stat.berkeley.edu/~aditya/)| [PDF](resources/pdf/tutorials/FullNotes248Spring2022TimeSeries.pdf) |
-| Pen & Paper Exercises in ML by [Michael U. Gutmann](https://michaelgutmann.github.io/)| [PDF](resources/pdf/tutorials/Pen_and_Paper_Exercises_in_ML_1741020114.pdf) |
-| Introduction to Probability Models by [Sheldon M. Ross](https://en.wikipedia.org/wiki/Sheldon_M._Ross)| [PDF](resources/pdf/books/Introduction_to_Probability_Models_Tenth_Edition_Sheldon_M_Ross.pdf) |
+| Introduction to Logistic Regression| [{{< fa file-pdf >}} Slides](resources/pdf/tutorials/logistic_regression_tutorial.pdf) |
+| Survival Analysis - A Gentle Introduction| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/survival-analysis-tutorial.pdf) |
+| Multilevel Modelling - A Gentle Introduction| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/multilevel-models-tutorial.pdf) |
+| Bayesian Regression - A Gentle Introduction| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/bayesian-regression-tutorial.pdf), [{{< fa table >}} Dataset](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) |
