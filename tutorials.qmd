@@ -9,6 +9,8 @@ Some of these tutorials are my own work; others I have curated for teaching. Mat
 
 ## Data Science
 
+## Data Science
+
 | Topic            | Resource Link                       |
 |-------------------|-------------------------------------|
 | Introduction to Logistic Regression| [{{< fa file-pdf >}} Slides](resources/pdf/tutorials/logistic_regression_tutorial.pdf) |
