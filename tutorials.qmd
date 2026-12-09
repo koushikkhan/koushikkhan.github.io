@@ -1,5 +1,5 @@
 ---
-title: "Books & Tutorials"
+title: "Tutorials"
 from: markdown+emoji
 resources:
   - .nojekyll
@@ -9,7 +9,7 @@ The tutorials featured on this page have either been created by me or curated fo
 
 | Topic            | Resource Link                       |
 |-------------------|-------------------------------------|
-| Introduction to Logistic Regression| [Slides, PDF](resources/pdf/tutorials/logistic_regression_tutorial.pdf) |
-| Survival Analysis - A Gentle Introduction| [Notes, PDF](resources/pdf/tutorials/survival-analysis-tutorial.pdf) |
-| Multilevel Modelling - A Gentle Introduction| [Notes, PDF](resources/pdf/tutorials/multilevel-models-tutorial.pdf) |
-| Bayesian Regression - A Gentle Introduction| [Notes, PDF](resources/pdf/tutorials/bayesian-regression-tutorial.pdf), [Dataset](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) |
+| Introduction to Logistic Regression| [{{< fa file-pdf >}} Slides](resources/pdf/tutorials/logistic_regression_tutorial.pdf) |
+| Survival Analysis - A Gentle Introduction| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/survival-analysis-tutorial.pdf) |
+| Multilevel Modelling - A Gentle Introduction| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/multilevel-models-tutorial.pdf) |
+| Bayesian Regression - A Gentle Introduction| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/bayesian-regression-tutorial.pdf), [{{< fa table >}} Dataset](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) |
