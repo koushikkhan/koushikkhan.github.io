@@ -5,20 +5,23 @@ resources:
   - .nojekyll
 ---
 
-The tutorials featured on this page have either been created by me or curated for the purpose of teaching. All external resources are properly credited to their original authors. Legitimate download links for the materials are provided below.
+Some of these tutorials are my own work; others I have curated for teaching. Materials by other authors are credited to them, with a direct link to the source. All downloads below are free to use.
+
+## Data Science
 
 ## Data Science
 
 | Topic            | Resource Link                       |
 |-------------------|-------------------------------------|
 | Introduction to Logistic Regression| [{{< fa file-pdf >}} Slides](resources/pdf/tutorials/logistic_regression_tutorial.pdf) |
-| Survival Analysis - A Gentle Introduction| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/survival-analysis-tutorial.pdf) |
-| Multilevel Modelling - A Gentle Introduction| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/multilevel-models-tutorial.pdf) |
-| Bayesian Regression - A Gentle Introduction| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/bayesian-regression-tutorial.pdf), [{{< fa table >}} Dataset](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) |
+| Survival Analysis| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/survival-analysis-tutorial.pdf) |
+| Multilevel Modelling| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/multilevel-models-tutorial.pdf) |
+| Bayesian Regression| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/bayesian-regression-tutorial.pdf), [{{< fa table >}} Dataset](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) |
 
 
 ## Programming
 
 | Topic            | Resource Link                       |
 |-------------------|-------------------------------------|
-| [Typst - The new foundation for documents](https://typst.app/docs/tutorial/)| [{{< fa file-pdf >}} Guide](resources/pdf/tutorials/typst-documentation.pdf) |
+| [The new foundation for documents by Typst](https://typst.app/docs/tutorial/)| [{{< fa file-pdf >}} Guide](resources/pdf/tutorials/typst-documentation.pdf) |
+| [Typst - From zero to hero by Stefano Coelati Rama](https://stefanocoelatirama.com/works/typst-from-zero-to-hero/)| [{{< fa file-pdf >}} Guide](resources/pdf/tutorials/TYPST HANDBOOK_FROM ZERO TO HERO_STEFANO COELATI RAMA_EN.pdf), [{{< fa brands github >}} GitHub](https://github.com/CRStefano/Typst-Handbook-A-Comprehensive-Guide) |
