@@ -18,7 +18,7 @@ website:
         text: Home
       - href: posts.qmd
         text: Blog
-      - href: tutorials.qmd
+      - href: teaching.qmd
         text: Teaching
       - href: projects.qmd
         text: Projects

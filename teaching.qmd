@@ -1,11 +1,12 @@
 ---
-title: "Tutorials"
+title: "Teaching"
+subtitle: "Slides, Lecture Notes & Scripts"
 from: markdown+emoji
 resources:
   - .nojekyll
 ---
 
-Some of these tutorials are my own work; others I have curated for teaching. Materials by other authors are credited to them, with a direct link to the source. All downloads below are free to use.
+Some of these materials are my own work; others I have curated for teaching. Materials by other authors are credited to them, with a direct link to the source. All downloads below are free to use.
 
 ## Data Science
 
