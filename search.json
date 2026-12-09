@@ -186,21 +186,28 @@
     "href": "tutorials.html",
     "title": "Tutorials",
     "section": "",
-    "text": "The tutorials featured on this page have either been created by me or curated for the purpose of teaching. All external resources are properly credited to their original authors. Legitimate download links for the materials are provided below."
+    "text": "Some of these tutorials are my own work; others I have curated for teaching. Materials by other authors are credited to them, with a direct link to the source. All downloads below are free to use."
   },
   {
     "objectID": "tutorials.html#data-science",
     "href": "tutorials.html#data-science",
     "title": "Tutorials",
     "section": "Data Science",
-    "text": "Data Science\n\n\n\nTopic\nResource Link\n\n\n\n\nIntroduction to Logistic Regression\n Slides\n\n\nSurvival Analysis - A Gentle Introduction\n Notes\n\n\nMultilevel Modelling - A Gentle Introduction\n Notes\n\n\nBayesian Regression - A Gentle Introduction\n Notes,  Dataset"
+    "text": "Data Science"
+  },
+  {
+    "objectID": "tutorials.html#data-science-1",
+    "href": "tutorials.html#data-science-1",
+    "title": "Tutorials",
+    "section": "Data Science",
+    "text": "Data Science\n\n\n\nTopic\nResource Link\n\n\n\n\nIntroduction to Logistic Regression\n Slides\n\n\nSurvival Analysis\n Notes\n\n\nMultilevel Modelling\n Notes\n\n\nBayesian Regression\n Notes,  Dataset"
   },
   {
     "objectID": "tutorials.html#programming",
     "href": "tutorials.html#programming",
     "title": "Tutorials",
     "section": "Programming",
-    "text": "Programming\n\n\n\nTopic\nResource Link\n\n\n\n\nTypst - The new foundation for documents\n Guide"
+    "text": "Programming\n\n\n\nTopic\nResource Link\n\n\n\n\nThe new foundation for documents by Typst\n Guide\n\n\nTypst - From zero to hero by Stefano Coelati Rama\n Guide,  GitHub"
   },
   {
     "objectID": "bookmarks.html",
