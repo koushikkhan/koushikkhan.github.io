@@ -186,7 +186,21 @@
     "href": "tutorials.html",
     "title": "Tutorials",
     "section": "",
-    "text": "The tutorials featured on this page have either been created by me or curated for the purpose of teaching. All external resources are properly credited to their original authors. Legitimate download links for the materials are provided below.\n\n\n\nTopic\nResource Link\n\n\n\n\nIntroduction to Logistic Regression\n Slides\n\n\nSurvival Analysis - A Gentle Introduction\n Notes\n\n\nMultilevel Modelling - A Gentle Introduction\n Notes\n\n\nBayesian Regression - A Gentle Introduction\n Notes,  Dataset"
+    "text": "The tutorials featured on this page have either been created by me or curated for the purpose of teaching. All external resources are properly credited to their original authors. Legitimate download links for the materials are provided below."
+  },
+  {
+    "objectID": "tutorials.html#data-science",
+    "href": "tutorials.html#data-science",
+    "title": "Tutorials",
+    "section": "Data Science",
+    "text": "Data Science\n\n\n\nTopic\nResource Link\n\n\n\n\nIntroduction to Logistic Regression\n Slides\n\n\nSurvival Analysis - A Gentle Introduction\n Notes\n\n\nMultilevel Modelling - A Gentle Introduction\n Notes\n\n\nBayesian Regression - A Gentle Introduction\n Notes,  Dataset"
+  },
+  {
+    "objectID": "tutorials.html#programming",
+    "href": "tutorials.html#programming",
+    "title": "Tutorials",
+    "section": "Programming",
+    "text": "Programming\n\n\n\nTopic\nResource Link\n\n\n\n\nTypst - The new foundation for documents\n Guide"
   },
   {
     "objectID": "bookmarks.html",
