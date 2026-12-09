@@ -19,7 +19,7 @@ website:
       - href: posts.qmd
         text: Blog
       - href: tutorials.qmd
-        text: Tutorials
+        text: Teaching
       - href: projects.qmd
         text: Projects
       - href: resume.qmd
