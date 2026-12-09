@@ -2,6 +2,7 @@
 **/docs/
 **/index_files/
 **/.DS_Store
+**/typst/
 
 /.quarto/
 
