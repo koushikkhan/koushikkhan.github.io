@@ -24,6 +24,7 @@ Some of these materials are my own work; others I have curated for teaching. Mat
 | Multilevel Modelling| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/multilevel-models-tutorial.pdf) |
 | Bayesian Regression| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/bayesian-regression-tutorial.pdf), [{{< fa table >}} Dataset](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) |
 | Spline Regression| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/spline-tutorial.pdf) |
+| Statistical Simulation - I| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/statistical-simulations-part1.pdf) |
 
 
 ### Programming
