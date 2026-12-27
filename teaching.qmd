@@ -1,6 +1,6 @@
 ---
 title: "Teaching"
-subtitle: "Slides, Lecture Notes & Scripts"
+subtitle: "Slides, Lecture Notes, Books & Scripts"
 from: markdown+emoji
 resources:
   - .nojekyll
@@ -8,14 +8,14 @@ resources:
 
 Some of these materials are my own work; others I have curated for teaching. Materials by other authors are credited to them, with a direct link to the source.
 
-### My Master's Thesis
+### Master's Thesis
 
 | Topic            | Resource Link                       |
 |-------------------|-------------------------------------|
 | Joint Modelling - Longitudinal Mixed Effects + AFT| [{{< fa file-pdf >}} Thesis](resources/pdf/thesis/joint_modeling_thesis.pdf), [{{< fa file-pdf >}} Slides](resources/pdf/thesis/joint_modelling_final_presentation.pdf), [{{< fa table >}} Dataset](resources/pdf/thesis/DMD.csv) |
 
 
-### Data Science
+### Slides & Lecture Notes
 
 | Topic            | Resource Link                       |
 |-------------------|-------------------------------------|
@@ -27,6 +27,12 @@ Some of these materials are my own work; others I have curated for teaching. Mat
 | Spline Regression| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/spline-tutorial.pdf) |
 | Statistical Simulation - I| [{{< fa file-pdf >}} Notes](resources/pdf/tutorials/statistical-simulations-part1.pdf) |
 
+
+### Reference Books
+
+| Topic            | Resource Link                       |
+|-------------------|-------------------------------------|
+| Linear Algebra Done Right - Sheldon Axler| [{{< fa file-pdf >}} Book](https://linear.axler.net/LADR4e.pdf) |
 
 ### Programming
 
